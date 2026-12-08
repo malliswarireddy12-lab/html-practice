@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malliswari | Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#141c32;--text:#f5f7ff;--muted:#b9c2d8;--accent:#65d6ff;--accent2:#a78bfa}
+    *{box-sizing:border-box;scroll-behavior:smooth}
+    body{margin:0;font-family:Arial, sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+    nav{position:sticky;top:0;z-index:10;background:#0b1020eF;border-bottom:1px solid #26314d;padding:14px 7%;display:flex;justify-content:space-between;align-items:center}
+    .brand{font-size:1.25rem;font-weight:700;color:var(--accent)}
+    nav a{color:var(--text);text-decoration:none;margin-left:20px}
+    nav a:hover{color:var(--accent)}
+    section{padding:78px 8%;scroll-margin-top:60px}
+    .hero{min-height:88vh;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 20% 20%,#26365f 0,transparent 38%),radial-gradient(circle at 80% 70%,#30234f 0,transparent 35%)}
+    .hero-inner{max-width:850px}
+    .eyebrow{color:var(--accent);letter-spacing:2px;text-transform:uppercase;font-size:.85rem}
+    h1{font-size:clamp(2.5rem,7vw,4.8rem);line-height:1.1;margin:12px 0}
+    h2{font-size:2rem;margin:0 0 24px}
+    h3{margin:0 0 8px;color:var(--accent)}
+    p{color:var(--muted)}
+    .subtitle{font-size:1.25rem}
+    .btn{display:inline-block;padding:11px 22px;margin:10px 8px 0 0;border-radius:24px;background:var(--accent);color:#08111f;text-decoration:none;font-weight:700}
+    .btn.secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+    .wrap{max-width:1050px;margin:auto}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .card{background:var(--panel);border:1px solid #293653;border-radius:16px;padding:22px}
+    .tag{display:inline-block;background:#24324e;color:#dceaff;padding:6px 11px;border-radius:18px;margin:5px;font-size:.9rem}
+    .timeline{border-left:2px solid var(--accent2);padding-left:22px}
+    .timeline .card{margin-bottom:16px}
+    .contact a{color:var(--accent);text-decoration:none}
+    footer{text-align:center;padding:25px;color:var(--muted);border-top:1px solid #26314d}
+    @media(max-width:650px){nav{padding:12px 5%;align-items:flex-start;gap:10px;flex-direction:column}nav a{margin:0 12px 0 0}section{padding:60px 6%}}
+  </style>
+</head>
+<body>
+<nav>
+  <div class="brand">Malliswari's Portfolio</div>
+  <div>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+    <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">B.Tech EEE Graduate | Fresher</div>
+    <h1>Hello, I'm <span style="color:var(--accent)">Malliswari</span></h1>
+    <p class="subtitle">Aspiring Software Developer | Python & Web Development Learner</p>
+    <p>Interested in learning technology, solving problems, and building useful solutions.</p>
+    <a class="btn" href="#about">Explore My Portfolio</a>
+    <a class="btn secondary" href="#contact">Contact Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I am a B.Tech graduate in Electrical and Electronics Engineering from KSRM College of Engineering, with an academic CGPA of 8.7. I am interested in starting my career in the software field and continuously improving my programming and technical skills.</p>
+      <p>I have basic knowledge of Python, C, HTML, CSS, Java, and MATLAB. I enjoy learning new technologies, practising aptitude and reasoning, analysing problems, and working with a team. I am also open to opportunities where I can learn, contribute, and grow as a fresher.</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div class="timeline">
+      <div class="card"><h3>B.Tech – Electrical and Electronics Engineering</h3><strong>KSRM College of Engineering, Kadapa</strong><p>CGPA: 8.7</p></div>
+      <div class="card"><h3>Intermediate</h3><strong>Sri Chaitanya Junior College, Tirupati</strong><p>Marks: 895 / 1000</p></div>
+      <div class="card"><h3>SSC</h3><strong>Deepthi High School</strong><p>GPA: 10.0 / 10.0</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>Programming</h3><span class="tag">Python – Basics</span><span class="tag">C – Basics</span><span class="tag">Java – Basics</span></div>
+      <div class="card"><h3>Web Technologies</h3><span class="tag">HTML</span><span class="tag">CSS</span></div>
+      <div class="card"><h3>Engineering Tools</h3><span class="tag">MATLAB – Basics</span><span class="tag">Multisim</span></div>
+      <div class="card"><h3>Core Interests</h3><span class="tag">IoT</span><span class="tag">Embedded Systems</span><span class="tag">Cloud Computing</span></div>
+    </div>
+    <h3 style="margin-top:28px">Strengths</h3>
+    <span class="tag">Quick Learner</span><span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Self-Confidence</span><span class="tag">Problem Solving</span>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects & Internship</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Smart EV Charging Station using IoT</h3>
+        <p><strong>Final-Year Project | Team Leader</strong></p>
+        <p>Designed and implemented an IoT-based EV charging station prototype to monitor charging parameters. The system uses an ESP32, INA219 current sensor, Wi-Fi connectivity, LCD display, and cloud-based data logging for remote monitoring.</p>
+        <p><strong>Technologies:</strong> ESP32, IoT, Wi-Fi, INA219, LCD, Cloud Data Logging.</p>
+      </div>
+      <div class="card">
+        <h3>Home Automation using IoT for Smart Living</h3>
+        <p><strong>APSSDC Embedded Systems Internship</strong></p>
+        <p>Worked on a home automation project as part of an embedded systems internship, learning the fundamentals of IoT, embedded systems, and smart-device control.</p>
+        <p><strong>Focus:</strong> Embedded Systems, IoT, Home Automation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <h2>Certifications & Learning</h2>
+    <div class="grid">
+      <div class="card"><h3>NPTEL</h3><p>Cloud Computing</p></div>
+      <div class="card"><h3>NPTEL</h3><p>Introduction to IoT</p></div>
+      <div class="card"><h3>Online Learning</h3><p>Python Programming – Udemy</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Get in Touch</h2>
+    <div class="card">
+      <p>I am looking for fresher opportunities in software development, Python, and IT-related roles. Feel free to connect with me.</p>
+      <p>Email: <a href="mailto:"malliswarireddy12@gmail.com">Add your email address</a></p>
+      <p>Phone: 7981870527</p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/malliswari-ankireddypalli-682276309?utm_source=share_via&utm_content=profile&utm_medium=member_android">Add your LinkedIn profile link</a></p>
+      <p>GitHub: <a href="YOUR_GITHUB_URL">Add your GitHub profile link</a></p>
+      <p style="font-size:.9rem">Before publishing, replace the contact placeholders with your actual details.</p>
+    </div>
+  </div>
+</section>
+<footer>© 2026 Malliswari. All rights reserved.</footer>
+</body>
+</html>
